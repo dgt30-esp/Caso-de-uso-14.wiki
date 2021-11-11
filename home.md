@@ -1,4 +1,4 @@
-El **caso de uso 9** está dedicado a la información relativa a la ubicación de grúas en tiempo real. 
+Home
 
 Es una interfaz para poder recibir la información enviada por los distintos operadores de grúas con la información de geoposicionamiento dinámico del vehículo y los estados durante la operación de auxilio. Esta información será procesada y se generarán eventos informativos que serán publicados por la bandeja de salida, para que terceros que se conecten y puedan facilitar la información a sus usuarios.
 
