@@ -1,6 +1,6 @@
 Estos *endpoints* son métodos del caso de uso que tienen el objetivo de crear, obtener información o eliminar una zona de carga y descarga.
 
-#### Crear aparcamiento
+#### Crear zona de carga y descarga
 
 - Method: POST
 
@@ -29,7 +29,7 @@ Estos *endpoints* son métodos del caso de uso que tienen el objetivo de crear, 
   }
   ```
 
-#### Obtener información de los aparcamientos de un municipio
+#### Obtener información de las zonas de carga y descarga de un municipio
 
 - Method: GET
 
@@ -78,7 +78,7 @@ Estos *endpoints* son métodos del caso de uso que tienen el objetivo de crear, 
   ]
   ```
 
-#### Obtener información de un aparcamiento
+#### Obtener información de una zona de carga y descarga
 
 - Method: GET
 
@@ -109,7 +109,7 @@ Estos *endpoints* son métodos del caso de uso que tienen el objetivo de crear, 
   ]
   ```
 
-#### Borrar aparcamiento
+#### Borrar zona de carga y descarga
 
 - Method: DEL
 
