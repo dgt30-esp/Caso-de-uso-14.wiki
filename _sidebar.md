@@ -2,8 +2,8 @@
 
 **Publicación**
 
-- [Tablas Maestras](publicacion/Tablas-Maestras)
-
 - [Evento](publicacion/Evento)
+
+- [Métodos](publicacion/Metodos)
 
 - [FAQ](publicacion/FAQ)
