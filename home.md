@@ -24,11 +24,11 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 - Información relativa al evento que se debe enviar:
 
-> [Evento](publicacion/Evento)
+> [Métodos de Suscripción](publicacion/Evento)
 
 - Información relativa a los métodos específicos del caso de uso:
 
-> [Métodos](publicacion/Metodos)
+> [Métodos de Publicación](publicacion/Metodos)
 
 ## Errores
 
@@ -41,8 +41,6 @@ Como se ha indicado anteriormente, todas las respuestas HTTP que no sean **200 �
     "message": "User not found or valid"
 }
 ```
-
-
 
 Estos errores tendrán tres categorías principales:
 
