@@ -13,7 +13,7 @@ A continuación se muestra la URL con las que se accede a la funcionalidad de pu
 | Publicación              | https://pre.cmobility30.es/use-case-14 | Endpoint del entorno de integración de clientes para la publicación (ciertos métodos de publicación serán accesibles para el consumo) |
 | Suscripción (Consumidor) | https://pre.cmobility30.es/use-case-14 | Endpoint del entorno de integración para la suscripción                                                                               |
 
-A continuación se describe la funcionalidad.
+A continuación se describen las funcionalidades:
 
 ## Publicación
 
