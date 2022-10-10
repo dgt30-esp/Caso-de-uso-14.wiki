@@ -16,6 +16,8 @@ Estos *endpoints* son métodos del caso de uso que tienen el objetivo de crear, 
       "postalCode":1,
       "timetable":"abc",
       "capacity":0,
+      "width": 2.5,
+      "length": 4.7,
       "geoJsonAddress":{
           "type":"Polygon",
           "coordinates":[
@@ -47,6 +49,8 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
       "postalCode":1,
       "timetable":"newTimeTable",
       "capacity":0,
+      "width": 2.5,
+      "length": 4.7,
       "geoJsonAddress":{
           "type":"Polygon",
           "coordinates":[
@@ -73,6 +77,10 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
 - timetable (texto): horario de la zona de carga y descarga
 
 - capacity (número entero): capacidad de la zona de carga y descarga
+
+- Width (Número decimal): Anchura de la zona de carga y descarga
+
+- Length (Número decimal): Longitud total de la zona de carga y descarga
 
 - geoJsonAddress: información geoespacial de la zona de carga y descarga
   
