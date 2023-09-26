@@ -106,6 +106,7 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
           "municipalityIneCode": 50297,
           "loadingAreaId": "1",
           "postalCode": 1,
+          "observations": "Observaciones",
           "address": "abcdef",
           "timetable": "newTimeTable",
           "capacity": 0,
@@ -126,9 +127,12 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
           "municipalityIneCode": 50297,
           "loadingAreaId": "2",
           "postalCode": 1,
+          "observations": "Observaciones",
           "address": "abcdefg",
           "timetable": "abc",
           "capacity": 10,
+          "length": 4.7,
+          "width": 2.5,
           "geoJsonAddress": {
               "type": "Polygon",
               "coordinates": [
@@ -158,6 +162,7 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
           "municipalityIneCode": 50297,
           "loadingAreaId": "1",
           "postalCode": 1,
+          "observations": "Observaciones",
           "address": "abcdef",
           "timetable": "newTimeTable",
           "capacity": 0,
