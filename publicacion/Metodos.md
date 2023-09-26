@@ -53,6 +53,8 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
       "capacity":0,
       "width": 2.5,
       "length": 4.7,
+      "observations": "Observaciones",
+      "timestamp": "2023-09-26 00:00:00",
       "geoJsonAddress":{
           "type":"Polygon",
           "coordinates":[
@@ -117,7 +119,8 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
   
               ]
             ]
-          }
+          },
+          "timestamp": "2023-09-26 00:00:00"
       },
       {
           "municipalityIneCode": 50297,
@@ -135,7 +138,8 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
                   [-0.864453,41.646200],[-0.864299,41.646176]
               ]
             ]
-          }
+          },
+          "timestamp": "2023-09-26 00:00:00"
       }
   ]
   ```
@@ -166,7 +170,8 @@ El evento es la parte principal de esta API de ingesta de datos. Con este evento
                   [-0.864453,41.646200],[-0.864299,41.646176]
               ]
             ]
-          }
+          },
+          "timestamp": "2023-09-26 00:00:00"
       }
   ]
   ```
