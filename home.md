@@ -21,11 +21,11 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 - Los detalles generales para realizar una petición:
 
-> [General · (cmobility30.es)](https://gitlab.devops.cmobility30.es/dgt3.0_esp/general/-/wikis/home)
+> [General · (cmobility30.es)](https://github.com/dgt30-esp/General/wiki)
 
 - Información relativa a los métodos específicos del caso de uso:
 
-> [Métodos de Publicación](publicacion/Metodos)
+> [Métodos de Publicación](https://github.com/dgt30-esp/Caso-de-uso-14/wiki/Metodos)
 
 **Nota:** *Algunos métodos de publicación para la obtención de información también podrán ser utilizados por los consumidores.*
 
