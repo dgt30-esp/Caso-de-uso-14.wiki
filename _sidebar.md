@@ -7,5 +7,3 @@
 **Suscripción (Consumidor)**
 
 - [Métodos de suscripción](publicacion/Metodos)
-
-- [FAQ](publicacion/FAQ)
