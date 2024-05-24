@@ -25,7 +25,7 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 - Información relativa a los métodos específicos del caso de uso:
 
-> [Métodos de Publicación](https://github.com/dgt30-esp/Caso-de-uso-14/wiki/Metodos)
+> [Métodos de Publicación](https://github.com/dgt30-esp/Caso-de-uso-14/wiki/Métodos-de-publicación)
 
 **Nota:** *Algunos métodos de publicación para la obtención de información también podrán ser utilizados por los consumidores.*
 
@@ -35,7 +35,7 @@ Este caso de uso dispone de una API REST para el consumo de los datos por parte 
 
 - Información relativa a los métodos específicos del caso de uso:
 
-> [Métodos de Suscripción](suscripcion/Metodos)
+> [Métodos de Suscripción](https://github.com/dgt30-esp/Caso-de-uso-14/wiki/Métodos-de-suscripción)
 
 ## Errores
 
